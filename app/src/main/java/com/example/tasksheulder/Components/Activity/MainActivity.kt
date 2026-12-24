@@ -16,7 +16,6 @@ import androidx.navigation.compose.rememberNavController
 import com.example.tasksheulder.Components.Bar.AppBottomBar
 import com.example.tasksheulder.Components.Bar.AppTopBar
 import com.example.tasksheulder.Components.Navigation.AppNavigation
-import com.example.tasksheulder.ui.theme.TaskSheulderTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

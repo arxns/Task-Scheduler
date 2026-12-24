@@ -19,9 +19,9 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.example.tasksheulder.Components.Navigation.MainRoute
 import com.example.tasksheulder.R
-import com.example.tasksheulder.ui.theme.BackgroundColor
-import com.example.tasksheulder.ui.theme.BarColor
-import com.example.tasksheulder.ui.theme.TextColor
+import com.example.tasksheulder.Components.ui.theme.BackgroundColor
+import com.example.tasksheulder.Components.ui.theme.BarColor
+import com.example.tasksheulder.Components.ui.theme.TextColor
 
 @Composable
 fun AppBottomBar(

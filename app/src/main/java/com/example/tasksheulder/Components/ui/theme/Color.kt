@@ -1,4 +1,4 @@
-package com.example.tasksheulder.ui.theme
+package com.example.tasksheulder.Components.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

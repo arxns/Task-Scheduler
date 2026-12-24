@@ -23,7 +23,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.tasksheulder.R
-import com.example.tasksheulder.ui.theme.BarColor
+import com.example.tasksheulder.Components.ui.theme.BarColor
 import kotlinx.coroutines.CoroutineScope
 
 @Composable

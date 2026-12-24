@@ -43,7 +43,9 @@ fun Water(
     ) { innerPadding ->
         Column(
             modifier = Modifier.padding(innerPadding)
-        ) { }
+        ) {
+
+        }
     }
 }
 
