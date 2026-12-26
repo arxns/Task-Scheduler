@@ -1,0 +1,11 @@
+package com.example.tasksheulder.Components.RoomBaseData
+
+import androidx.room3.Entity
+import androidx.room3.PrimaryKey
+
+@Entity(tableName = "tasks")
+data class TaskEntity(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val title: String,
+    val isDone: Boolean = false
+)

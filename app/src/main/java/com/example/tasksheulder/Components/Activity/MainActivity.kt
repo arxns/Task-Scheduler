@@ -10,12 +10,14 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import com.example.tasksheulder.Components.Bar.AppBottomBar
 import com.example.tasksheulder.Components.Bar.AppTopBar
 import com.example.tasksheulder.Components.Navigation.AppNavigation
+import com.example.tasksheulder.Components.RoomBaseData.TasKDataBase
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -49,7 +51,6 @@ fun Main(
 
     }
 }
-
 @Preview
 @Composable
 fun MainScreen() {
