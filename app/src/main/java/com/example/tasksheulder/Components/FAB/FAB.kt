@@ -22,8 +22,7 @@ import com.example.tasksheulder.R
 @Composable
 fun FAB(
     onCLick: () -> Unit,
-    @DrawableRes icon: Int,
-    text: String) {
+    @DrawableRes icon: Int) {
     FloatingActionButton(
         onClick = {onCLick},
         shape = CircleShape,
@@ -38,11 +37,6 @@ fun FAB(
                 contentDescription = null,
                 modifier = Modifier.size(30.dp),
                 tint = Color.Unspecified
-            )
-            Text(
-                text = text,
-                fontSize = 15.sp,
-                color = Color.Black
             )
         }
     }

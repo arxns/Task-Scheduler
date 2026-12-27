@@ -44,7 +44,7 @@ fun Water(
             AppBottomBar(navController)
         },
         floatingActionButton = {
-            FAB({}, R.drawable.waterglass, "Добавить стакан")
+            FAB({}, R.drawable.waterglass)
         }
     ) { innerPadding ->
         Column(

@@ -15,7 +15,11 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -27,6 +31,7 @@ import androidx.navigation.compose.rememberNavController
 import com.example.tasksheulder.Components.Bar.AppBottomBar
 import com.example.tasksheulder.Components.Bar.AppTopBar
 import com.example.tasksheulder.Components.FAB.FAB
+import com.example.tasksheulder.Components.Menu.DropDownMenuButton
 import com.example.tasksheulder.Components.Navigation.AppNavigation
 import com.example.tasksheulder.Components.RoomBaseData.TasKDataBase
 import com.example.tasksheulder.Components.ui.theme.TaskSheulderTheme
@@ -49,6 +54,7 @@ fun Main(
     navController: NavHostController
 ) {
     val scope = rememberCoroutineScope()
+    var showMenu by remember { mutableStateOf(false) }
     Scaffold(
         topBar = {
             AppTopBar(
@@ -59,7 +65,16 @@ fun Main(
             AppBottomBar(navController)
         },
         floatingActionButton = {
-            FAB({}, R.drawable.pencil, "Добавить задачу")
+            DropDownMenuButton(
+                onClick = {showMenu = true},
+                onClick1 = {},
+                onClick2 = {},
+                onClick3 = {},
+                icon = R.drawable.pencil,
+                text1 = "Добавить мероприятие",
+                text2 = "Добавить задачу",
+                text3 = "Добавить свой вариант"
+            )
         }
     )
     { innerPadding ->
