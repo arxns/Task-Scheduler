@@ -9,7 +9,7 @@ import kotlinx.coroutines.flow.Flow
 @Dao
 interface TaskDAO {
     @Query("SELECT * FROM tasks")
-    suspend fun getAll(): Flow<List<TaskEntity>>
+    fun getAll(): Flow<List<TaskEntity>>
 
     @Insert
     suspend fun insert(task: TaskEntity)
