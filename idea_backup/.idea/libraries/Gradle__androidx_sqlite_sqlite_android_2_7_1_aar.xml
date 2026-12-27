@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.sqlite:sqlite-android:2.7.1@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.6.0/transforms/14dac35efec73073617a2bdfb3daaa84/transformed/sqlite/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.6.0/transforms/14dac35efec73073617a2bdfb3daaa84/transformed/sqlite/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-android/2.7.1/8541cd391e37b9e768a3c0192253f7fc33a84555/sqlite-android-2.7.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

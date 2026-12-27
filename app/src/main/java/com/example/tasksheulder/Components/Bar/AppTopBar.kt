@@ -36,7 +36,7 @@ fun AppTopBar(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(bottomStart = 15.dp, bottomEnd = 15.dp))
-            .height(100.dp),
+            .height(130.dp),
         color = BarColor
     ) {
         Row(

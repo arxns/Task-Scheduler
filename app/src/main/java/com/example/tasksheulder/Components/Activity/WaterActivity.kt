@@ -13,10 +13,13 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation.NavController
+import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import com.example.tasksheulder.Components.Bar.AppBottomBar
 import com.example.tasksheulder.Components.Bar.AppTopBar
+import com.example.tasksheulder.Components.FAB.FAB
 import com.example.tasksheulder.Components.Navigation.AppNavigation
+import com.example.tasksheulder.R
 
 class WaterActivity: ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -30,7 +33,7 @@ class WaterActivity: ComponentActivity() {
 
 @Composable
 fun Water(
-    navController: NavController
+    navController: NavHostController
 ) {
     val scope = rememberCoroutineScope()
     Scaffold(
@@ -39,6 +42,9 @@ fun Water(
         },
         bottomBar = {
             AppBottomBar(navController)
+        },
+        floatingActionButton = {
+            FAB({}, R.drawable.waterglass, "Добавить стакан")
         }
     ) { innerPadding ->
         Column(

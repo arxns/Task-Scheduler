@@ -18,6 +18,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.example.tasksheulder.Components.Navigation.MainRoute
+import com.example.tasksheulder.Components.Navigation.WaterRoute
 import com.example.tasksheulder.R
 import com.example.tasksheulder.Components.ui.theme.BackgroundColor
 import com.example.tasksheulder.Components.ui.theme.BarColor
@@ -57,7 +58,7 @@ fun AppBottomBar(
             )
             NavigationBarItem(
                 selected = true,
-                onClick = {},
+                onClick = {navController.navigate(WaterRoute)},
                 icon = {
                     Icon(
                         painter = painterResource(R.drawable.water),

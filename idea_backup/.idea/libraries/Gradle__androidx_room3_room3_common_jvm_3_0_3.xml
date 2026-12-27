@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.room3:room3-common-jvm:3.0.3" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.room3" artifactId="room3-common-jvm" version="3.0.3" baseVersion="3.0.3" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.room3/room3-common-jvm/3.0.3/5dd066c8a91cf67ea4917c207dd7012bbe184aff/room3-common-jvm-3.0.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.room3/room3-common-jvm/3.0.3/158e1f6f05b067be0c44fa30fff2c42cbc33047e/room3-common-jvm-3.0.3-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
