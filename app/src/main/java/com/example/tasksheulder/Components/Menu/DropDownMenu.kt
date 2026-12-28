@@ -4,17 +4,20 @@ import androidx.annotation.DrawableRes
 import androidx.compose.foundation.layout.Box
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.FloatingActionButton
+import androidx.compose.material3.ExposedDropdownMenuDefaults
+import androidx.compose.material3.MenuDefaults
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import com.example.tasksheulder.Components.FAB.FAB
 
 @Composable
 fun DropDownMenuButton(
-    onClick: () -> Unit,
     onClick1: () -> Unit,
     onClick2: () -> Unit,
     onClick3: () -> Unit,
@@ -26,22 +29,34 @@ fun DropDownMenuButton(
     var expanded by remember { mutableStateOf(false) }
     Box(
     ) {
-        FAB(onClick, icon)
+        FAB(
+            { expanded = true},
+            icon
+        )
         DropdownMenu(
             expanded = expanded,
             onDismissRequest = {expanded = false}
         ) {
             DropdownMenuItem(
-                text = {text1},
-                onClick = {onClick1}
+                text = {Text(text = text1, color = Color.Black)},
+                onClick = {
+                    onClick1
+                    expanded = false
+                }
             )
             DropdownMenuItem(
-                text = {text2},
-                onClick = {onClick2}
+                text = {Text(text = text2, color = Color.Black)},
+                onClick = {
+                    onClick2
+                    expanded = false
+                }
             )
             DropdownMenuItem(
-                text = {text3},
-                onClick = {onClick3}
+                text = {Text(text = text3, color = Color.Black)},
+                onClick = {
+                    onClick3
+                    expanded = false
+                }
             )
         }
     }

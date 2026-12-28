@@ -66,7 +66,6 @@ fun Main(
         },
         floatingActionButton = {
             DropDownMenuButton(
-                onClick = {showMenu = true},
                 onClick1 = {},
                 onClick2 = {},
                 onClick3 = {},

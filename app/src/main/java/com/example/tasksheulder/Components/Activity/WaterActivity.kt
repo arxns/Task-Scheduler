@@ -7,17 +7,16 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import androidx.navigation.NavController
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import com.example.tasksheulder.Components.Bar.AppBottomBar
 import com.example.tasksheulder.Components.Bar.AppTopBar
 import com.example.tasksheulder.Components.FAB.FAB
+import com.example.tasksheulder.Components.Menu.DropDownMenuButton
 import com.example.tasksheulder.Components.Navigation.AppNavigation
 import com.example.tasksheulder.R
 
@@ -44,7 +43,15 @@ fun Water(
             AppBottomBar(navController)
         },
         floatingActionButton = {
-            FAB({}, R.drawable.waterglass)
+            DropDownMenuButton(
+                onClick1 = {},
+                onClick2 = {},
+                onClick3 = {},
+                icon = R.drawable.waterglass,
+                text1 = "Добавить 200 мл",
+                text2 = "Добавить 300 мл",
+                text3 = "Добавить свой вариант"
+            )
         }
     ) { innerPadding ->
         Column(
